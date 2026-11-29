@@ -1,2 +1,2 @@
 # AI-IN-90days
-This is where ai learn AI from scratch.
+This is where I learn AI from scratch.
